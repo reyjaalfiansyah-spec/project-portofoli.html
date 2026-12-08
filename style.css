@@ -365,7 +365,7 @@ section h2::after {
   background-color: rgba(147, 51, 234, 0.08);
 }
 
-/* 7. PROJECTS SECTION */
+/* 7. PROJECTS SECTION (SERAGAM SEMUA KARTU) */
 #projects {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -377,12 +377,17 @@ section h2::after {
   margin-bottom: 0.5rem;
 }
 .project-card {
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  border-radius: 12px;
-  padding: 1.5rem;
+  background-color: var(--bg-surface);
+  border: 1px solid rgba(192, 132, 252, 0.18);
+  border-radius: 22px;
+  padding: 1.75rem 1.5rem;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow:
+    0 16px 32px rgba(0, 0, 0, 0.45),
+    0 0 20px rgba(91, 33, 182, 0.14);
   transition:
     transform 0.3s ease,
     border-color 0.3s ease,
@@ -390,87 +395,15 @@ section h2::after {
 }
 .project-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(0, 183, 255, 0.45);
-  box-shadow:
-    0 12px 30px rgba(0, 0, 0, 0.5),
-    0 0 18px rgba(91, 33, 182, 0.2);
-}
-.project-card img {
-  width: 100%;
-  height: 170px;
-  object-fit: cover;
-  border-radius: 8px;
-  margin-bottom: 1.2rem;
-  background-color: #181c2c;
-  border: 1px solid var(--border-subtle);
-}
-.project-card h3 {
-  font-size: 1.1rem;
-  color: #ffffff;
-  margin-bottom: 0.6rem;
-}
-.project-card p {
-  font-size: 0.92rem;
-  color: var(--text-muted);
-  margin-bottom: 1rem;
-}
-.project-card .tech-stack {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--rgb-violet);
-  margin-top: auto;
-  margin-bottom: 1.2rem;
-}
-.project-card a {
-  display: inline-block;
-  text-align: center;
-  font-size: 0.85rem;
-  font-weight: 600;
-  padding: 0.55rem 1rem;
-  margin-bottom: 0.5rem;
-  border-radius: 6px;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  background-color: rgba(255, 255, 255, 0.03);
-  transition: all 0.25s ease;
-}
-.project-card a:last-child {
-  margin-bottom: 0;
-}
-.project-card a:hover {
-  background: linear-gradient(90deg, var(--rgb-blue), var(--rgb-purple));
-  color: #ffffff;
-  border-color: transparent;
-  box-shadow:
-    0 0 16px rgba(0, 183, 255, 0.35),
-    0 0 20px rgba(147, 51, 234, 0.3);
-  transform: translateY(-2px);
-}
-.project-card a:active {
-  transform: scale(0.97);
-}
-
-/* KARTU KE-3: GAMING CONTENT CREATOR */
-#projects .project-card:nth-of-type(3) {
-  background-color: var(--bg-surface);
-  border-radius: 22px;
-  padding: 1.75rem 1.5rem;
-  align-items: center;
-  text-align: center;
-  border: 1px solid rgba(192, 132, 252, 0.18);
-  box-shadow:
-    0 16px 32px rgba(0, 0, 0, 0.45),
-    0 0 20px rgba(91, 33, 182, 0.14);
-}
-#projects .project-card:nth-of-type(3):hover {
   border-color: rgba(0, 183, 255, 0.5);
   box-shadow:
     0 18px 36px rgba(0, 0, 0, 0.55),
     0 0 24px rgba(147, 51, 234, 0.25);
 }
-#projects .project-card:nth-of-type(3) img {
+.project-card img {
   width: 100%;
   max-width: 240px;
-  height: 220px;
+  height: 200px;
   object-fit: contain;
   object-position: center;
   border-radius: 16px;
@@ -485,36 +418,42 @@ section h2::after {
     ),
     #10121d;
   border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text-muted);
+  font-size: 0.85rem;
   transition:
     transform 0.3s ease,
     border-color 0.3s ease;
 }
-#projects .project-card:nth-of-type(3):hover img {
+.project-card:hover img {
   transform: scale(1.03);
   border-color: rgba(192, 132, 252, 0.45);
 }
-#projects .project-card:nth-of-type(3) h3 {
-  font-size: 1.25rem;
+.project-card h3 {
+  font-size: 1.2rem;
   line-height: 1.35;
+  color: #ffffff;
   margin-bottom: 0.85rem;
 }
-#projects .project-card:nth-of-type(3) p {
+.project-card p {
   font-size: 0.9rem;
+  color: var(--text-muted);
   margin-bottom: 1rem;
 }
-#projects .project-card:nth-of-type(3) .tech-stack {
-  font-size: 0.9rem;
+.project-card .tech-stack {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--rgb-violet);
   margin-top: auto;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.4rem;
 }
-#projects .project-card:nth-of-type(3) a {
+.project-card a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 100%;
   max-width: 220px;
-  padding: 0.85rem 1.5rem;
-  margin-bottom: 0;
+  padding: 0.8rem 1.5rem;
+  margin-bottom: 0.6rem;
   border-radius: 9999px;
   border: 1px solid rgba(255, 255, 255, 0.25);
   background: linear-gradient(
@@ -524,11 +463,19 @@ section h2::after {
   );
   color: #11131f;
   font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 700;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease;
 }
-#projects .project-card:nth-of-type(3) a:hover {
+.project-card a:last-child {
+  margin-bottom: 0;
+}
+.project-card a:hover {
   background: linear-gradient(90deg, var(--rgb-blue), var(--rgb-purple));
   color: #ffffff;
   border-color: transparent;
@@ -537,7 +484,7 @@ section h2::after {
     0 0 26px rgba(147, 51, 234, 0.35);
   transform: translateY(-3px);
 }
-#projects .project-card:nth-of-type(3) a:active {
+.project-card a:active {
   transform: scale(0.97);
 }
 
@@ -658,9 +605,7 @@ footer {
 footer p {
   margin: 0.3rem 0;
 }
-
-/* 10. RESPONSIVE MOBILE */
-@media (max-width: 700px) {
+/ @media (max-width: 700px) {
   nav {
     flex-direction: column;
   }
