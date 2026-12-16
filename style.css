@@ -2,18 +2,18 @@
 
 /* 1. VARIABEL WARNA*/
 :root {
-  bg-dark: #090b12;
-  bg-card: #111420;
-  bg-surface: #181622;
-  bg-nav: rgba(9, 11, 18, 0.85);
-  text-main: #e6ecff;
-  text-muted: #98a2c2;
-  border-subtle: rgba(255, 255, 255, 0.08);
-  rgb-blue: #00b7ff;
-  rgb-blue-deep: #2563eb;
-  rgb-purple: #9333ea;
-  rgb-violet: #c084fc;
-  rgb-gradient: linear-gradient(
+  --bg-dark: #090b12;
+  --bg-card: #111420;
+  --bg-surface: #181622;
+  --bg-nav: rgba(9, 11, 18, 0.85);
+  --text-main: #e6ecff;
+  --text-muted: #98a2c2;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --rgb-blue: #00b7ff;
+  --rgb-blue-deep: #2563eb;
+  --rgb-purple: #9333ea;
+  --rgb-violet: #c084fc;
+  --rgb-gradient: linear-gradient(
     90deg,
     var(--rgb-blue),
     var(--rgb-blue-deep),
